@@ -18,7 +18,6 @@ public class Steps {
         driver.manage().window().maximize();
         driver.get("https://ndosisimplifiedautomation.vercel.app/");
         Thread.sleep(5000);
-
     }
     @And("I click login button")
     public void i_click_login_button() {
