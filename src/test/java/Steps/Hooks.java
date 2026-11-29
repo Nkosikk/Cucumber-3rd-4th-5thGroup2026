@@ -42,10 +42,10 @@ public class Hooks {
 
     @AfterStep
     public void addScreenshots(Scenario scenario) {
-        if (scenario.isFailed()) {
+//        if (scenario.isFailed()) {
             byte[] screenshot = ((TakesScreenshot) getDriver()).getScreenshotAs(OutputType.BYTES);
             scenario.attach(screenshot, "image/png", "image");
-        }
+//        }
     }
 
 }
