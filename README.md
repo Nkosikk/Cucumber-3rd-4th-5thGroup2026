@@ -163,3 +163,4 @@ generated reports, or screenshots containing sensitive information.
 - **Chrome does not start:** update Chrome and ensure Selenium Manager has network access.
 - **Element timeout:** confirm the website is reachable and its element locators have not changed.
 - **Stale output:** run `mvn clean test` before reviewing the reports.
+to be deleted
